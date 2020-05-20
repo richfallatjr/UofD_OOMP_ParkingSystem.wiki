@@ -1,4 +1,5 @@
-# ASSIGNMENT INSTRUCTIONS
+ASSIGNMENT INSTRUCTIONS
+===========================
 
 The University has a need to develop an Object-Oriented Parking System. Each assignment will build towards creating the parking system.
 
@@ -8,4 +9,19 @@ The University has a need to develop an Object-Oriented Parking System. Each ass
 * The University provides a 20% discount to compact cars compare to SUV cars.
 * For simplicity, assume that the Parking Office sends a monthly bill to customer and customer pays it outside of the parking system.
 * Each week you will need to submit an updated Class Diagram along with the other deliverables for the assignment.
+
+TODO
+========
+
+.. epigraph::
+
+    I am happy to see you understand why there is not a need for the main class.  It is usually around week 6 when new learners start to understand why.
+
+    Your enum is fine - an enum is just to provide a label to a value.  You could have have a class that had an SUV as a value of 0, and the compact as 1.   The enum provides a nice way to read it in the code and understand what it is without having to look anything up.
+
+    I sent an email during the week about the Money class and to use a double rather than a long for the amount.  A float works here also.
+
+    Please see additional feedback above.
+
+
 
