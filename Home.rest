@@ -40,7 +40,9 @@ First Assignment
 .. epigraph::
 
     Good work on the Address and Customers classes.  Few notes:
-There is no need to create main methods with the classes.   It is common for new learners, especially if they are coming from a procedural language, to want the classes to do “something”.  But they do not need to – they are an entity by itself.   We are not going to be implementing an application in the course – just the classes.  The Junit test though, will execute the methods to insure all aspects and outcomes of the method are tested.  Given that you did though – there is an error in AddressMain.  Do not submit projects with errors in them, regardless of where they are in the future.  The error you do have is because there is not a matching constructor.
+
+    There is no need to create main methods with the classes.   It is common for new learners, especially if they are coming from a procedural language, to want the classes to do “something”.  But they do not need to – they are an entity by itself.   We are not going to be implementing an application in the course – just the classes.  The Junit test though, will execute the methods to insure all aspects and outcomes of the method are tested.  Given that you did though – there is an error in AddressMain.  Do not submit projects with errors in them, regardless of where they are in the future.  The error you do have is because there is not a matching constructor.
+
     I do not know about having an Address constructor that accepts another Address object.  Rather than call that constructor, I just would just copy it elsewhere.
 
     What is the purpose of CustomerProfile?  It just seems to have an ID in it.
