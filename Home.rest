@@ -29,7 +29,7 @@ TODO
 
     The CarType enumeration file was just to be what was shown in the assignment. There were no methods defined in it. The discount should have been calculated in the getDailyRate method in ParkingLot.
 
-    .. seealso::        
+.. seealso::        
 
         the class diagram for CarType will just show the types and no methods. Please address for next submission
 
