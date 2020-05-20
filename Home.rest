@@ -23,5 +23,11 @@ TODO
 
     Please see additional feedback above.
 
+    Money and ParkingLot were to be immutable - meaning they are created with values in the constuctor, and do not have setter methods. It is typical to use the final keyword when defining the attributes also. -5
+
+    When creating the default constructor (or empty constructor since no parameters are pass), do not assign default values. Attributes will initialize as zero for numerics and nulls for strings.
+
+    The CarType enumeration file was just to be what was shown in the assignment. There were no methods defined in it. The discount should have been calculated in the getDailyRate method in ParkingLot.
+
 
 
